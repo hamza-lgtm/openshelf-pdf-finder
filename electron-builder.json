@@ -1,0 +1,25 @@
+{
+  "appId": "org.openshelf.bookfinder",
+  "productName": "OpenShelf PDF Finder",
+  "copyright": "Copyright © 2026 OpenShelf",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "dist-electron/**/*",
+    "build/icon.png",
+    "package.json"
+  ],
+  "win": {
+    "signAndEditExecutable": false,
+    "icon": "build/icon.ico",
+    "target": [
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "artifactName": "OpenShelf-PDF-Finder-${version}-portable.${ext}"
+  }
+}
