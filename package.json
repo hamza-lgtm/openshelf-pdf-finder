@@ -22,7 +22,8 @@
     "test": "vitest run",
     "test:live": "npm run build:main && node tests/liveSmoke.mjs",
     "generate:icon": "node scripts/generateIcon.mjs",
-    "package:win": "npm run build && electron-builder --win portable --x64"
+    "package:win": "npm run build && electron-builder --win nsis --x64",
+    "package:win:portable": "npm run build && electron-builder --win portable --x64"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

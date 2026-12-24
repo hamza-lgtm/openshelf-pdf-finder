@@ -16,10 +16,24 @@
     "icon": "build/icon.ico",
     "target": [
       {
-        "target": "portable",
+        "target": "nsis",
         "arch": ["x64"]
       }
-    ],
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "OpenShelf PDF Finder",
+    "installerIcon": "build/icon.ico",
+    "uninstallerIcon": "build/icon.ico",
+    "installerHeaderIcon": "build/icon.ico",
+    "runAfterFinish": true,
+    "artifactName": "OpenShelf-PDF-Finder-Setup-${version}.${ext}"
+  },
+  "portable": {
     "artifactName": "OpenShelf-PDF-Finder-${version}-portable.${ext}"
   }
 }

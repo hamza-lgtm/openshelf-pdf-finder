@@ -5,8 +5,8 @@ A Windows desktop application that searches **legally free** books (public domai
 ## Download & Install
 
 1. Go to the [GitHub Releases page](https://github.com/hamza-lgtm/openshelf-pdf-finder/releases/latest).
-2. Download **`OpenShelf-PDF-Finder-1.0.0-portable.exe`**.
-3. Run the file directly — it is a standalone Windows x64 portable executable and requires no installer.
+2. Download **`OpenShelf-PDF-Finder-Setup-1.0.0.exe`**.
+3. Run the installer to launch the Windows setup wizard — you can choose your install folder, it creates Desktop and Start Menu shortcuts, and registers an uninstaller in Windows Installed Apps.
 
 ## Features
 
@@ -32,7 +32,7 @@ npm start            # Build and launch the desktop app
 npm test             # Run unit & integration tests (Vitest)
 npm run test:live    # Run live end-to-end search-to-download smoke test
 npm run build        # Compile TypeScript main process and Vite renderer
-npm run package:win  # Build standalone portable Windows .exe in release/
+npm run package:win  # Build Windows NSIS installer .exe in release/
 ```
 
 ## Adding a New Source
